@@ -1,6 +1,6 @@
 {
  "owner": "whatever0148-cmd",
- "fetched": "2026-12-30",
+ "fetched": "2026-12-31",
  "source": "graphql",
  "days": [
   [
@@ -1449,7 +1449,7 @@
   ],
   [
    "2026-12-28",
-   33
+   34
   ],
   [
    "2026-12-29",
@@ -1457,7 +1457,11 @@
   ],
   [
    "2026-12-30",
-   0
+   6
+  ],
+  [
+   "2026-12-31",
+   5
   ]
  ],
  "repo_languages": {
@@ -1568,9 +1572,10 @@
    "JavaScript": 37987
   },
   "bijli-desk": {
-   "JavaScript": 524221,
+   "JavaScript": 539260,
    "HTML": 9542,
-   "CSS": 7176
+   "CSS": 7176,
+   "Python": 4644
   },
   "haq": {
    "JavaScript": 51337,
@@ -1578,10 +1583,10 @@
    "CSS": 2205
   },
   "kaghaz": {
-   "JavaScript": 80456,
+   "JavaScript": 150780,
    "Python": 10852,
    "HTML": 3865,
-   "CSS": 2428
+   "CSS": 3042
   },
   "RoomShift": {
    "JavaScript": 12148,
@@ -1602,6 +1607,11 @@
   "pehredar": {
    "Python": 92832,
    "HTML": 11048
+  },
+  "asli-rate": {
+   "JavaScript": 620765,
+   "CSS": 11188,
+   "HTML": 6898
   },
   "Releaf": {
    "HTML": 10304,
@@ -1658,6 +1668,12 @@
    "JavaScript": 14668,
    "CSS": 6519,
    "HTML": 4646
+  },
+  "LastFlex": {
+   "JavaScript": 42255,
+   "Python": 8425,
+   "HTML": 5645,
+   "CSS": 3866
   }
  }
 }
